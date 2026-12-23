@@ -3,7 +3,7 @@
 
 package:
   name: r-unmarked
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4ec0e85955ecd9e683fc281db31c78007cd18d73284ddf8b102087a06f7505c0
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
